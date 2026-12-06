@@ -2,11 +2,11 @@
   "name": "library-book-management-system",
   "version": "1.0.0",
   "description": "REST API for managing library books, users, and borrowing records",
-  "main": "src\\server.js",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node src\\server.js",
-    "dev": "nodemon --watch .env src\\server.js",
-    "seed:admin": "node scripts\\createAdmin.js"
+    "start": "node src/server.js",
+    "dev": "nodemon --watch .env src/server.js",
+    "seed:admin": "node scripts/createAdmin.js"
   },
   "engines": {
     "node": ">=18"
